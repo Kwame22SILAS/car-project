@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SILAS RENTALS</title>
+  <meta name="description" content="Fast, reliable car rentals. Book in minutes on any device." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/> 
+</head>
+<body>
+  <!-- ======= Header / Navigation ======= -->
+  <header id="siteHeader" role="banner">
+    <div class="container nav" aria-label="Primary">
+      <a class="logo" href="#" aria-label="SILASRentals">
+        <span>SILASRentals</span>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#fleet">Fleet</a></li>
+          <li><a href="#benefits">Benefits</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn ghost" href="#contact">Support</a>
+        <a class="btn primary" href="#book">Book now</a>
+        <button class="btn ghost menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">☰</button>
+      </div>
+
+      <div id="mobileMenu" role="dialog" aria-modal="false" aria-label="Mobile navigation">
+        <a href="#how">How it works</a>
+        <a href="#fleet">Fleet</a>
+        <a href="#benefits">Benefits</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Support</a>
+        <a href="#book">Book now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======= Hero ======= -->
+  <section class="hero container" id="book">
+    <div>
+      <div class="eyebrow">Drive in minutes</div>
+      <h1>Premium car rentals at everyday prices.</h1>
+      <p class="subhead">Pick your ride, choose your dates, and hit the road. No queues, no hidden fees, no stress.</p>
+
+      <div class="hero-card" role="search">
+        <form class="form" id="searchForm">
+          <div class="field" aria-live="polite">
+            <label for="pickup">Pickup location</label>
+            <input id="pickup" name="pickup" placeholder="City or airport" required />
+          </div>
+          <div class="field" aria-live="polite">
+            <label for="dropoff">Return location</label>
+            <input id="dropoff" name="dropoff" placeholder="Same as pickup" />
+          </div>
+          <div class="field field--sm">
+            <label for="start">Pickup date</label>
+            <input id="start" name="start" type="date" required />
+          </div>
+          <div class="field field--sm">
+            <label for="end">Return date</label>
+            <input id="end" name="end" type="date" required />
+          </div>
+          <div class="field field--sm">
+            <label for="category">Car type</label>
+            <select id="category" name="category">
+              <option value="">Any</option>
+              <option value="economy">Economy</option>
+              <option value="sedan">Sedan</option>
+              <option value="suv">SUV</option>
+              <option value="luxury">Luxury</option>
+              <option value="van">Van</option>
+            </select>
+          </div>
+          <button class="btn primary" type="submit">Search cars</button>
+        </form>
+      </div>
+
+      <div class="mt-2">
+        <span class="pill">🕒 24/7 pickup</span>
+        <span class="pill">💳 No hidden fees</span>
+        <span class="pill">🛡️ Full coverage options</span>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <img src="pngwing.com (7).png" alt="true"/>
+      <div class="spark" aria-live="polite">⚡ <b>Instant</b> confirmation</div>
+    </div>
+  </section>
+
+  <!-- ======= How it works ======= -->
+  <section id="how">
+    <div class="container">
+      <h2 class="section-title">How it works</h2>
+      <p class="section-sub">Three simple steps and you're on the road.</p>
+      <div class="steps">
+        <div class="card step">
+          <i>🔎</i>
+          <div>
+            <h3>Search</h3>
+            <p class="muted">Enter your locations and dates to see real‑time availability across our fleet.</p>
+          </div>
+        </div>
+        <div class="card step">
+          <i>🚗</i>
+          <div>
+            <h3>Select</h3>
+            <p class="muted">Compare cars, features and prices. Choose the perfect fit for your trip.</p>
+          </div>
+        </div>
+        <div class="card step">
+          <i>✅</i>
+          <div>
+            <h3>Go</h3>
+            <p class="muted">Instant confirmation. Pick up with your ID and payment card. Drive safely!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Fleet ======= -->
+  <section id="fleet">
+    <div class="container">
+      <h2 class="section-title">Popular cars near you</h2>
+      <p class="section-sub">Hand‑picked vehicles with transparent pricing. All include basic insurance and 24/7 support.</p>
+
+      <div class="cars" id="carsGrid" aria-live="polite">
+        <!-- Cards are injected/enhanced by JS; static fallbacks below -->
+        <article class="card car" data-category="economy">
+          <img alt="Economy hatchback" src="pngwing.com (5).png" width="300" height="220"/>
+          <div class="meta">
+            <h3>Hyundia Elantra</h3>
+            <span class="badge">GH¢300.00/day</span>
+          </div>
+          <div class="tags"><span>Auto</span><span>4 seats</span><span>AC</span></div>
+          <a class="btn" href="#" aria-label="Hyundia Elantra">View details</a>
+        </article>
+
+        <article class="card car" data-category="sedan">
+          <img alt="#" src="pngwing.com (6).png" width="390" height="200"/>
+          <div class="meta">
+            <h3>BMW 3 series F30 coupe</h3>
+            <span class="badge">GH¢500.00/day</span>
+          </div>
+          <div class="tags"><span>Auto</span><span>4 seats</span><span>Bluetooth</span></div>
+          <a class="btn" href="#" aria-label="BMW 3 series F30 coupe">View details</a>
+        </article>
+
+        <article class="card car" data-category="suv">
+          <img alt="SUV" src="pngwing.com (10).png" width="330" height="220"/>
+          <div class="meta">
+            <h3>black Jeep</h3>
+            <span class="badge">GHC600/day</span>
+          </div>
+          <div class="tags"><span>Auto</span><span>5 seats</span><span>4x4</span></div>
+          <a class="btn" href="#" aria-label="black Jeep">View details</a>
+        </article>
+
+        <article class="card car" data-category="luxury">
+          <img alt="Luxury sedan" src="pngwing.com (8).png" width="330" height="220"/>
+          <div class="meta">
+            <h3>farrari</h3>
+            <span class="badge">GHC 950/day</span>
+          </div>
+          <div class="tags"><span>Auto</span><span>Leather</span><span>GPS</span></div>
+          <a class="btn" href="#" aria-label="farrari">View details</a>
+        </article>
+
+        <article class="card car" data-category="SUV">
+          <img alt="suv" src="pngwing.com (11).png" width="370" height="200"/>
+          <div class="meta">
+            <h3>Benz SLS AMG</h3>
+            <span class="badge">GHC700/day</span>
+          </div>
+          <div class="tags"><span>Manual</span><span>4 seats</span><span>Dual AC</span></div>
+          <a class="btn" href="#" aria-label="Mercedes-Benz SLS AMG">View details</a>
+        </article>
+
+        <article class="card car" data-category="Economy">
+          <img alt="van" src="pngwing.com (13).png"/>
+          <div class="meta">
+            <h3>white Toyota Hi-Ace van</h3>
+            <span class="badge">GHC1,000/day</span>
+          </div>
+          <div class="tags"><span>Auto</span><span>12 seats</span><span>AWD</span></div>
+          <a class="btn" href="#" aria-label="white Toyota Hi-Ace van">View details</a>
+        </article>
+      </div>
+
+      <div class="mt-3" style="display:flex;gap:.6rem;flex-wrap:wrap">
+        <button class="btn ghost" data-filter="">All</button>
+        <button class="btn ghost" data-filter="economy">Economy</button>
+        <button class="btn ghost" data-filter="sedan">Sedan</button>
+        <button class="btn ghost" data-filter="suv">SUV</button>
+        <button class="btn ghost" data-filter="luxury">Luxury</button>
+        <button class="btn ghost" data-filter="van">Van</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Benefits ======= -->
+  <section id="benefits">
+    <div class="container">
+      <h2 class="section-title">Why choose RoadFlex</h2>
+      <p class="section-sub">Transparent pricing and flexible terms that fit your trip.</p>
+      <div class="benefits">
+        <div class="card benefit">
+          <i>💸</i>
+          <div>
+            <h4>No hidden fees</h4>
+            <p class="muted">See exactly what you pay. Taxes and mandatory charges disclosed upfront.</p>
+          </div>
+        </div>
+        <div class="card benefit">
+          <i>🛡️</i>
+          <div>
+            <h4>Full coverage</h4>
+            <p class="muted">Optional damage waiver and theft protection for peace of mind.</p>
+          </div>
+        </div>
+        <div class="card benefit">
+          <i>🕒</i>
+          <div>
+            <h4>24/7 support</h4>
+            <p class="muted">We’re here any time—roadside assistance included with every booking.</p>
+          </div>
+        </div>
+        <div class="card benefit">
+          <i>⚡</i>
+          <div>
+            <h4>Instant pickup</h4>
+            <p class="muted">Skip the lines with online check‑in at select locations.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Testimonials ======= -->
+  <section>
+    <div class="container">
+      <h2 class="section-title">Trusted by thousands</h2>
+      <div class="grid" style="grid-template-columns:repeat(3,1fr)">
+        <blockquote class="card">“Car was spotless and pickup took 5 minutes. Best rental I've had.” <div class="muted mt-1">— Ama, Accra</div></blockquote>
+        <blockquote class="card">“Great value and customer service helped me swap cars in an hour.” <div class="muted mt-1">— Kofi, Kumasi</div></blockquote>
+        <blockquote class="card">“Clear prices and no surprise fees. Will rent again.” <div class="muted mt-1">— Adjoa, Cape Coast</div></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FAQ ======= -->
+  <section id="faq">
+    <div class="container">
+      <h2 class="section-title">Frequently asked questions</h2>
+      <div class="faq">
+        <details>
+          <summary>What do I need to rent a car?</summary>
+          <p>Valid driver’s license, a payment card in your name, and a form of ID. Age limits and deposits may apply depending on car class.</p>
+        </details>
+        <details>
+          <summary>Can I return the car to a different location?</summary>
+          <p>Yes, one‑way rentals are available on most routes. A one‑way fee may apply and is shown before booking.</p>
+        </details>
+        <details>
+          <summary>What’s included in the price?</summary>
+          <p>Base daily rate, basic insurance, taxes and required fees. Extras like child seats or additional drivers can be added during checkout.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Contact / CTA ======= -->
+  <section id="contact">
+    <div class="container card">
+      <div class="grid" style="grid-template-columns:1.2fr .8fr; align-items:center">
+        <div>
+          <h2 class="section-title">Need help with a booking?</h2>
+          <p class="section-sub">Chat with our team or send us an email and we’ll get back within minutes.</p>
+          <div class="sub">
+            <input type="email" id="email" placeholder="Your email" aria-label="Email"/>
+            <button class="btn primary" id="cta">Contact us</button>
+          </div>
+          <p class="muted mt-1" id="ctaMsg" aria-live="polite"></p>
+        </div>
+        <div>
+          <img alt="Customer support" src="pngwing.com (15).png"/>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Footer ======= -->
+  <footer>
+    <div class="container foot">
+      <div>
+        <div class="logo" style="margin-bottom:.6rem">
+          <strong> <a href="#how">SILASRentals</a></strong>
+        </div>
+  
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#">About</a>
+        <a href="#">Careers</a>
+        <a href="#">Press</a>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <a href="#faq">FAQ</a>
+        <a href="#">Contact</a>
+        <a href="#">Insurance</a>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+        <a href="#">Cookies</a>
+     <p class="muted">© <span id="year"></span> SILASRentals. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
